@@ -6,6 +6,8 @@
 
 ---
 
+Project demo video: https://drive.google.com/file/d/1dnfzHVIHKYAXpMDj2J-6MUq7AQGL4oUF/view?usp=sharing
+
 ## Overview
 
 **CampusCourier** is a low-cost autonomous indoor delivery robot designed to automate the repetitive transportation of documents, electronic components, hand tools, and laboratory samples between rooms in university buildings. Built on a differential-drive acrylic chassis powered by an **Arduino Uno R3**, the robot follows designated corridor guide lines using a 5-channel infrared (IR) reflectance array with Proportional-Derivative (PD) steering control and halts safely when an **HC-SR04** ultrasonic sensor detects obstacles ahead.
